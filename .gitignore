@@ -1,0 +1,24 @@
+# Compiled & build artifacts (NetBeans / Ant / Maven)
+/build/
+/dist/
+/target/
+*.class
+*.war
+*.ear
+*.log
+
+# NetBeans private & local IDE config
+/nbproject/private/
+.nb-gradle/
+.idea/
+*.iml
+.vscode/
+
+# Local environment & secrets
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
